@@ -1,0 +1,1 @@
+This is a Stone Paper Scissor game built with HTML, CSS, and JavaScript. Play against the computer, track scores, and have fun with this simple, classic game. It's a great example of a functional web application using core front-end technologies.
